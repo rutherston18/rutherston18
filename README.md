@@ -1,25 +1,28 @@
 ## Hello :)
 
-My name is **Arsh Mathur,** and I am currently studying Engineering Physics at IIT Madras. 
+I'm **Arsh Mathur**, an Engineering Physics undergrad at **IIT Madras** and Guild Captain of the AI & Software Guild.
 
-- I have recently started exploring the domain of AI/ML, and have worked on a bunch of stuff - mechanistic interpretability, computer vision for satellite imageery, a lot of hackathons too! (check out the paper me and my team recently published - https://arxiv.org/pdf/2611.39659) 
-- I love Linux systems, as they are really fascinating to me. I am slowly learning bash and how the kernel works, and someday I hope I'll set up my own Arch distro (btw) (currently on Fedora 44 KDE)
-- I love studying physics, and would love to do something in that field if the opportunity arises. I am more of an implementation and tech kind of guy, so I would want to work with satellite systems or simulations! 
+### AI/ML & Research
+I spend most of my time building and breaking models—from mechanistic interpretability to vision-language systems and privacy-preserving ML.
+- **[ISRO GeoSpatial Solution (Inter IIT Tech Meet 14.0)](https://github.com/rutherston18/ISRO-GeoNLI)** — Geospatial vision-language models for satellite imagery 
+- **[DP-BPE](https://github.com/rutherston18/DP-BPE)** — Differentially private byte-pair encoding for membership-resilient tokenizers.
+- **[Mechanistic Interpretability](https://github.com/rutherston18/Generalizable-Probes-for-Detecting-Factual-Correctness-in-LLMs)** — Activation probing and datasets on various model families, including Gemma, Llama and Qwen. ([arXiv paper](https://arxiv.org/pdf/2611.39659)).
 
-You can reach out to me through mail/LinkedIn messages, would love to have a chat about anything actually! 
+### Systems & Linux
+I love digging into how things actually work under the hood. Currently daily-driving **Fedora 44 KDE** (Wayland + tiling), tinkering with low-level power/thermal configs, HPC/Slurm and clusters. Someday I'll probably end up on Arch (btw).
+
+### Physics & Engineering
+I'm very much an implementation-first kind of person—if there's a way to bridge physics with code, whether through simulations, scientific ML, or satellite systems, I'm in.
+- **Molecular Surrogate Modeling** — Physics-informed surrogate models for molecular docking.
+
+---
+
+**What I usually work with:** `Python` · `C++` · `PyTorch` · `CUDA` · `Linux` · `Slurm` · `Git`
+
+**Off the keyboard:** Practicing C++ competitive programming, reading sci-fi and classic literature, gaming on Linux, and occasionally doing stand-up comedy.
+
+Always up for a chat about research, Linux, physics, or anything interesting—feel free to reach out!
+
+[Email](mailto:arshmathurj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mathurarsh/) 
+
 Cheers :)
-
-<!--
-**rutherston18/rutherston18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
